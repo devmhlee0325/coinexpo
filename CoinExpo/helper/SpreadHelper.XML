@@ -1,0 +1,573 @@
+﻿<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>SpreadHelper</name>
+    </assembly>
+    <members>
+        <member name="T:SpreadHelper.ButtonHelper">
+            <summary>
+            SHEET 버튼 추가
+            </summary>
+        </member>
+        <member name="M:SpreadHelper.ButtonHelper.#ctor(FarPoint.Win.Spread.SheetView,System.Int32,System.Drawing.Bitmap)">
+            <summary>
+            SHEET 버튼 추가(Column)
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="column">적용COLUMN</param>
+            <param name="image">버튼이미지</param>
+        </member>
+        <member name="M:SpreadHelper.ButtonHelper.#ctor(FarPoint.Win.Spread.SheetView,System.Int32,System.Int32,System.Drawing.Bitmap)">
+            <summary>
+            SHEET 버튼 추가(Cell)
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="row">적용ROW</param>
+            <param name="column">적용COLUMN</param>
+            <param name="image">버튼이미지</param>
+        </member>
+        <member name="M:SpreadHelper.ButtonHelper.#ctor(FarPoint.Win.Spread.SheetView,System.Int32,System.Drawing.Bitmap,System.String)">
+            <summary>
+            SHEET 버튼 추가(Column) + 텍스트
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="column">적용COLUMN</param>
+            <param name="image">버튼이미지</param>
+            <param name="text">버튼텍스트</param>
+        </member>
+        <member name="T:SpreadHelper.ComboBoxHelper">
+            <summary>
+            SHEET 콤보박스 추가
+            </summary>
+        </member>
+        <member name="M:SpreadHelper.ComboBoxHelper.#ctor(FarPoint.Win.Spread.SheetView,System.Int32,System.Data.DataSet,System.String,System.String)">
+            <summary>
+            SHEET 콤보박스 추가(Column)
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="column">적용COLUMN</param>
+            <param name="ds">데이터셋</param>
+            <param name="code">코드</param>
+            <param name="name">명칭</param>
+        </member>
+        <member name="M:SpreadHelper.ComboBoxHelper.#ctor(FarPoint.Win.Spread.SheetView,System.Int32,System.Int32,System.Data.DataSet,System.String,System.String)">
+            <summary>
+            SHEET 콤보박스 추가(Cell)
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="row">적용ROW</param>
+            <param name="column">적용COLUMN</param>
+            <param name="ds">데이터셋</param>
+            <param name="code">코드</param>
+            <param name="name">명칭</param>
+        </member>
+        <member name="T:SpreadHelper.ExportHelper">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:SpreadHelper.ExportHelper.ExcelSaveDesktop(FarPoint.Win.Spread.FpSpread,System.String,System.String)">
+            <summary>
+            SHEET EXCEL 저장(바탕화면)
+            </summary>
+            <param name="spread">SHEET</param>
+            <param name="filename">EXCEL 파일명</param>
+            <param name="password">패스워드</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.ExportHelper.ExcelSaveDialog_CopyRestore(FarPoint.Win.Spread.FpSpread,System.String)">
+            <summary>
+            SHEET EXCEL 이중 저장(DIALOG)
+            </summary>
+            <param name="spread">SHEET</param>
+            <param name="filename">EXCEL 파일명</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.ExportHelper.ExcelSaveDialog(FarPoint.Win.Spread.FpSpread,System.String,System.String)">
+            <summary>
+            SHEET EXCEL 저장(DIALOG)
+            </summary>
+            <param name="spread">SHEET</param>
+            <param name="filename">EXCEL 파일명</param>
+            <param name="password">PASSWORD</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.ExportHelper.CSVSaveDialog(FarPoint.Win.Spread.SheetView,System.String)">
+            <summary>
+            SHEET CSV 저장(DIALOG)
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="filename">CSV 파일명</param>
+            <returns></returns>
+        </member>
+        <member name="T:SpreadHelper.HyperLinkHelper">
+            <summary>
+            SHEET 하이퍼링크 추가
+            </summary>
+        </member>
+        <member name="M:SpreadHelper.HyperLinkHelper.#ctor(FarPoint.Win.Spread.FpSpread)">
+             <summary>
+            
+             </summary>
+        </member>
+        <member name="M:SpreadHelper.HyperLinkHelper.Event_Init">
+            <summary>
+            SHEET 하이퍼링크 이벤트 초기화
+            </summary>
+        </member>
+        <member name="M:SpreadHelper.HyperLinkHelper.#ctor(FarPoint.Win.Spread.SheetView,System.Int32)">
+            <summary>
+            SHEET 하이퍼링크 추가(Column)
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="col">적용COLUMN</param>
+        </member>
+        <member name="M:SpreadHelper.HyperLinkHelper.#ctor(FarPoint.Win.Spread.SheetView,System.Int32,System.Int32)">
+            <summary>
+            SHEET 하이퍼링크 추가(Cell)
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="row">적용ROW</param>
+            <param name="col">적용COLUMN</param>
+        </member>
+        <member name="M:SpreadHelper.HyperLinkHelper.fpSpread_Error(System.Object,FarPoint.Win.Spread.ErrorEventArgs)">
+            <summary>
+            하이퍼링크 오류 처리
+            </summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="T:SpreadHelper.PagingHelper">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:SpreadHelper.PagingHelper.#ctor(System.Windows.Forms.TableLayoutPanel)">
+            <summary>
+            기준 TableLayoutPanel 지정
+            </summary>
+            <param name="p_table"></param>
+        </member>
+        <member name="M:SpreadHelper.PagingHelper.PagePanel(FarPoint.Win.Spread.SheetView,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            SHEET PAGING 설정
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="rows">한 SHEET에 나타나는 ROW수</param>
+            <param name="pages">PAGE 위치지정</param>
+            <param name="groups">GROUP 위치지정</param>
+        </member>
+        <member name="T:SpreadHelper.Properties.Resources">
+            <summary>
+              지역화된 문자열 등을 찾기 위한 강력한 형식의 리소스 클래스입니다.
+            </summary>
+        </member>
+        <member name="P:SpreadHelper.Properties.Resources.ResourceManager">
+            <summary>
+              이 클래스에서 사용하는 캐시된 ResourceManager 인스턴스를 반환합니다.
+            </summary>
+        </member>
+        <member name="P:SpreadHelper.Properties.Resources.Culture">
+            <summary>
+              이 강력한 형식의 리소스 클래스를 사용하여 모든 리소스 조회에 대해 현재 스레드의 CurrentUICulture 속성을
+              재정의합니다.
+            </summary>
+        </member>
+        <member name="P:SpreadHelper.Properties.Resources.First_16x16">
+            <summary>
+              System.Drawing.Bitmap 형식의 지역화된 리소스를 찾습니다.
+            </summary>
+        </member>
+        <member name="P:SpreadHelper.Properties.Resources.Last_16x16">
+            <summary>
+              System.Drawing.Bitmap 형식의 지역화된 리소스를 찾습니다.
+            </summary>
+        </member>
+        <member name="P:SpreadHelper.Properties.Resources.Next_16x16">
+            <summary>
+              System.Drawing.Bitmap 형식의 지역화된 리소스를 찾습니다.
+            </summary>
+        </member>
+        <member name="P:SpreadHelper.Properties.Resources.Prev_16x16">
+            <summary>
+              System.Drawing.Bitmap 형식의 지역화된 리소스를 찾습니다.
+            </summary>
+        </member>
+        <member name="T:SpreadHelper.SheetValidation">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:SpreadHelper.SheetValidation.Validation_Null(FarPoint.Win.Spread.SheetView,System.Int32)">
+            <summary>
+            NULL 유효성 검사
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="column">적용 COLUMN</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SheetValidation.Validation_Null(FarPoint.Win.Spread.SheetView,System.Int32[])">
+            <summary>
+            NULL 유효성 검사
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="columns">적용 COLUMN(배열)</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SheetValidation.Validation_Date(FarPoint.Win.Spread.SheetView,System.Int32[])">
+            <summary>
+            DATETIME 유효성 검사
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="columns">적용 COLUMN(배열)</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SheetValidation.Validation_ErrStr(FarPoint.Win.Spread.SheetView,System.Int32[],System.String)">
+            <summary>
+            ERROR TEXT 유효성 검사
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="columns">적용 COLUMN(배열)</param>
+            <param name="str_error">ERROR MESSAGE</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SheetValidation.Validation_Compare(FarPoint.Win.Spread.SheetView,System.Int32,System.Int32)">
+            <summary>
+            VALUE 비교 유효성 검사
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="column_LARGE">큰값</param>
+            <param name="column_SMALL">작은값</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SheetValidation.Validation_LODLOQ(FarPoint.Win.Spread.SheetView,System.Int32,System.Int32)">
+            <summary>
+            VALUE(LOD/LOQ) 비교 유효성 검사
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="column_LOD">LOD 컬럼</param>
+            <param name="column_LOQ">LOQ 컬럼</param>
+            <returns></returns>
+        </member>
+        <member name="T:SpreadHelper.SpreadInfo">
+            <summary>
+            시트 데이터 정보
+            </summary>
+        </member>
+        <member name="M:SpreadHelper.SpreadInfo.CheckCount(FarPoint.Win.Spread.SheetView,System.Int32)">
+            <summary>
+            체크된 ROW COUNT
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="column">CHECKBOX COLUMN</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadInfo.AutoColumnWidth(System.String,System.Single,System.Single,System.Single)">
+            <summary>
+            Byte에 따른 컬럼길이 반환
+            </summary>
+            <param name="str">컬럼명</param>
+            <param name="ratio">길이비율(기본 6.66)</param>
+            <param name="min_width">최소길이(기본 100F)</param>
+            <param name="max_width">최대길이(기본 200F)</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadInfo.AutoColumnWidth(System.String[],System.Single,System.Single,System.Single)">
+            <summary>
+            Byte에 따른 컬럼길이 반환(2개 이상)
+            </summary>
+            <param name="arr_str">컬럼명(배열)</param>
+            <param name="ratio">길이비율(기본 6.66)</param>
+            <param name="min_width">최소길이(기본 100F)</param>
+            <param name="max_width">최대길이(기본 200F)</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadInfo.FindColumn(FarPoint.Win.Spread.SheetView,System.Int32)">
+            <summary>
+            DataTable Column 변환
+            </summary>
+            <param name="sheet">시트</param>
+            <param name="cols">컬럼</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadInfo.FindCell(FarPoint.Win.Spread.SheetView,System.Int32,System.Int32)">
+            <summary>
+            DataTable Cell 변환
+            </summary>
+            <param name="sheet">시트</param>
+            <param name="rows"></param>
+            <param name="cols">컬럼</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadDesign.#ctor">
+            <summary>
+            SHEET DESIGN
+            </summary>
+        </member>
+        <member name="M:SpreadHelper.SpreadDesign.#ctor(FarPoint.Win.Spread.SheetView,System.Boolean)">
+            <summary>
+            SPREAD SHEET DESIGN 초기화
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="Edit_Flag">SHEET 수정여부</param>
+        </member>
+        <member name="M:SpreadHelper.SpreadDesign.ReadOnly">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:SpreadHelper.SpreadDesign.SheetVScroll(FarPoint.Win.Spread.SheetView,System.Int32)">
+            <summary>
+            SHEET SCROLL 추가(가장 넓은 컬럼)
+            </summary>
+            <param name="sheet"></param>
+            <param name="vs_width">Vertical Scroll 너비</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadDesign.SheetVScroll14(FarPoint.Win.Spread.SheetView,System.Int32)">
+            <summary>
+            SHEET SCROLL 추가(가장 넓은 컬럼)
+            </summary>
+            <param name="sheet"></param>
+            <param name="vs_width">Vertical Scroll 너비(DX14 Default 21)</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadDesign.SheetVScroll(FarPoint.Win.Spread.SheetView,System.Int32,System.Int32)">
+            <summary>
+            SHEET SCROLL 추가(컬럼 선택)
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="row">기준 ROW</param>
+            <param name="col_last">변경 COLUMN</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadDesign.SheetColumnWidth(FarPoint.Win.Spread.SheetView)">
+            <summary>
+            SHEET 크기에 따른 COLUMN 너비 설정/COLUMN에 TAG 지정하여 너비 고정
+            </summary>
+            <param name="sheet">SHEET</param>
+        </member>
+        <member name="M:SpreadHelper.SpreadDesign.SheetColumnWidth(FarPoint.Win.Spread.SheetView,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            SHEET 크기에 따른 COLUMN 너비 설정
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="start">적용 COLUMN(시작)</param>
+            <param name="end">적용 COLUMN(끝)</param>
+            <param name="fix_width">고정 너비</param>
+        </member>
+        <member name="M:SpreadHelper.SpreadDesign.SheetColumnOverWidth(FarPoint.Win.Spread.SheetView,System.Int32)">
+            <summary>
+            CELL 길이에 따른 COLUMN 너비 설정
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="column">적용 COLUMN</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadDesign.SheetColumnOverWidth(FarPoint.Win.Spread.SheetView,System.Int32,System.Int32)">
+            <summary>
+            CELL 길이에 따른 COLUMN 너비 설정
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="columnA">적용 COLUMN(시작)</param>
+            <param name="columnB">적용 COLUMN(끝)</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadEvent.#ctor(FarPoint.Win.Spread.FpSpread,System.Boolean)">
+            <summary>
+            SHEET 이벤트 선언(중복선언시 오류)
+            </summary>
+            <param name="fp"></param>
+            <param name="resize"></param>
+        </member>
+        <member name="M:SpreadHelper.SpreadEvent.Evnet_ResizeAll">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:SpreadHelper.SpreadEvent.Event_CheckHeader(System.Int32)">
+            <summary>
+            SHEET 체크박스 이벤트
+            </summary>
+            <param name="col_ck"></param>
+        </member>
+        <member name="M:SpreadHelper.SpreadEvent.Event_CellOnerow(System.Int32)">
+            <summary>
+            SHEET 선택 이벤트(단일)
+            </summary>
+            <param name="col_ck"></param>
+        </member>
+        <member name="M:SpreadHelper.SpreadEvent.Event_CellOverlap(System.Int32)">
+            <summary>
+            SHEET 선택 이벤트(다중)
+            </summary>
+            <param name="col_ck"></param>
+        </member>
+        <member name="M:SpreadHelper.SpreadEvent.Event_ButtonOnerow(System.Int32,System.Int32)">
+            <summary>
+            SHEET 버튼 선택 이벤트
+            </summary>
+            <param name="col_ck"></param>
+            <param name="col_bt"></param>
+        </member>
+        <member name="M:SpreadHelper.SpreadEvent.Event_ButtonOverlap(System.Int32,System.Int32)">
+            <summary>
+            SHEET 버튼 선택 이벤트(다중)
+            </summary>
+            <param name="col_ck"></param>
+            <param name="col_bt"></param>
+        </member>
+        <member name="T:SpreadHelper.SpreadFunc">
+            <summary>
+            시트 컨트롤 함수
+            </summary>
+        </member>
+        <member name="M:SpreadHelper.SpreadFunc.InputRowNumber(FarPoint.Win.Spread.SheetView,System.Int32)">
+            <summary>
+            CELL NUMBER 추가
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="column">컬럼지정</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadFunc.AddCheckBoxColumnHeader(FarPoint.Win.Spread.SheetView,System.Int32,System.Boolean)">
+            <summary>
+            COLUMN HEADER CHECKBOX 추가
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="column_ck">적용 COLUMN</param>
+            <param name="check_flag">초기 체크여부</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadFunc.AddCheckBoxColumn(FarPoint.Win.Spread.SheetView,System.Int32)">
+            <summary>
+            COLUMN CHECKBOX 추가
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="column">CHECKBOX COLUMN</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadFunc.CheckRow(FarPoint.Win.Spread.SheetView,System.Int32,System.Int32)">
+            <summary>
+            특정 ROW CHECK
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="click_row">적용 ROW</param>
+            <param name="column">CHECKBOX COLUMN</param>
+        </member>
+        <member name="M:SpreadHelper.SpreadFunc.SheetCellType(FarPoint.Win.Spread.SheetView,System.String,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            CELL TYPE 설정
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="type">CELLTYPE</param>
+            <param name="columnA">적용 COLUMN(시작)</param>
+            <param name="columnB">적용 COLUMN(끝)</param>
+            <param name="min">최소값(0)/NCT,PCT적용</param>
+            <param name="max">최대값(1)/NCT적용 / PCT 기본값(MaxValue)은 1이며 값 수정시 변경됨</param>
+            <param name="val_decimal">소수점/NCT적용</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadFunc.CellMerge(FarPoint.Win.Spread.SheetView,System.Int32)">
+            <summary>
+            CELL COLUMN 자동 병합
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="column">병합 COLUMN</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadFunc.CellMergeGroup(FarPoint.Win.Spread.SheetView,System.Int32,System.Int32)">
+            <summary>
+            CELL COLUMN GROUP 사용자 병합
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="fixrow">고정 ROW</param>
+            <param name="column">병합 COLUMN</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadFunc.ConvertBlankCell(FarPoint.Win.Spread.SheetView,System.Int32,System.String)">
+            <summary>
+            빈CELL 일괄 문자열 변환
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="column">COLUMN</param>
+            <param name="str">변경 문자열</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadFunc.ConvertBlankCell(FarPoint.Win.Spread.SheetView,System.Int32,System.Int32,System.String)">
+            <summary>
+            빈CELL 일괄 문자열 변환
+            </summary>
+            <param name="sheet"></param>
+            <param name="columnA">COLUMN(시작)</param>
+            <param name="columnB">COLUMN(끝)</param>
+            <param name="str">변경 문자열</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadFunc.ExponentPoint(FarPoint.Win.Spread.SheetView,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            CELL 지수형 표시
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="columnA">COLUMN(시작)</param>
+            <param name="columnB">COLUMN(끝)</param>
+            <param name="max_point">기준소수점</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadFunc.DecimalPoint(FarPoint.Win.Spread.SheetView,System.Int32,System.Int32)">
+            <summary>
+            CELL 소수점 표시
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="columnA">COLUMN(시작)</param>
+            <param name="columnB">COLUMN(끝)</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadFunc.SeparatorPoint(FarPoint.Win.Spread.SheetView,System.Int32,System.Int32)">
+            <summary>
+            CELL 구분자 표시
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="columnA">COLUMN(시작)</param>
+            <param name="columnB">COLUMN(끝)</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadFunc.AddSheetButton(FarPoint.Win.Spread.SheetView,System.Int32,System.Drawing.Bitmap)">
+            <summary>
+            SHEET 버튼 추가
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="column">적용 COLUMN</param>
+            <param name="image">버튼 이미지</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadFunc.AddSheetButton(FarPoint.Win.Spread.SheetView,System.Int32,System.Int32,System.Drawing.Bitmap)">
+            <summary>
+            SHEET 버튼 추가
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="row">적용 ROW</param>
+            <param name="column">적용 COLUMN</param>
+            <param name="image">버튼 이미지</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadFunc.AddSheetButton(FarPoint.Win.Spread.SheetView,System.Int32,System.Drawing.Bitmap,System.String)">
+            <summary>
+            SHEET 버튼 추가
+            </summary>
+            <param name="sheet">SHEET</param>
+            <param name="column">적용 COLUMN</param>
+            <param name="image">버튼 이미지</param>
+            <param name="text">버튼 텍스트</param>
+            <returns></returns>
+        </member>
+        <member name="M:SpreadHelper.SpreadFunc.AddSheetSideButton(System.Drawing.Image,System.String)">
+            <summary>
+            SHEET 사이드 버튼 추가
+            </summary>
+            <param name="btn_image">버튼 이미지</param>
+            <param name="btn_tag">버튼 TAG</param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

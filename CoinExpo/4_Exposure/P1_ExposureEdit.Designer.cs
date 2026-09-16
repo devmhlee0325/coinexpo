@@ -1,0 +1,227 @@
+﻿
+namespace CoinExpo
+{
+    partial class P1_ExposureEdit
+    {
+        /// <summary> 
+        /// 필수 디자이너 변수입니다.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary> 
+        /// 사용 중인 모든 리소스를 정리합니다.
+        /// </summary>
+        /// <param name="disposing">관리되는 리소스를 삭제해야 하면 true이고, 그렇지 않으면 false입니다.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region 구성 요소 디자이너에서 생성한 코드
+
+        /// <summary> 
+        /// 디자이너 지원에 필요한 메서드입니다. 
+        /// 이 메서드의 내용을 코드 편집기로 수정하지 마세요.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(P1_ExposureEdit));
+            this.Panel_Title = new System.Windows.Forms.Panel();
+            this.Panel_Sub = new System.Windows.Forms.Panel();
+            this.TLP_LeftMenu = new System.Windows.Forms.TableLayoutPanel();
+            this.Image_Step1 = new DevExpress.XtraEditors.SimpleButton();
+            this.Image_Step2 = new DevExpress.XtraEditors.SimpleButton();
+            this.Image_Step3 = new DevExpress.XtraEditors.SimpleButton();
+            this.Image_Step4 = new DevExpress.XtraEditors.SimpleButton();
+            this.pictureBox_LeftMenu = new System.Windows.Forms.PictureBox();
+            this.TLP_LeftMenu.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox_LeftMenu)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // Panel_Title
+            // 
+            this.Panel_Title.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.Panel_Title.Location = new System.Drawing.Point(200, 0);
+            this.Panel_Title.Name = "Panel_Title";
+            this.Panel_Title.Size = new System.Drawing.Size(800, 50);
+            this.Panel_Title.TabIndex = 1050;
+            // 
+            // Panel_Sub
+            // 
+            this.Panel_Sub.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.Panel_Sub.Location = new System.Drawing.Point(200, 50);
+            this.Panel_Sub.Name = "Panel_Sub";
+            this.Panel_Sub.Size = new System.Drawing.Size(800, 550);
+            this.Panel_Sub.TabIndex = 1048;
+            // 
+            // TLP_LeftMenu
+            // 
+            this.TLP_LeftMenu.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(189)))), ((int)(((byte)(196)))), ((int)(((byte)(213)))));
+            this.TLP_LeftMenu.CellBorderStyle = System.Windows.Forms.TableLayoutPanelCellBorderStyle.Single;
+            this.TLP_LeftMenu.ColumnCount = 1;
+            this.TLP_LeftMenu.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.TLP_LeftMenu.Controls.Add(this.Image_Step1, 0, 0);
+            this.TLP_LeftMenu.Controls.Add(this.Image_Step2, 0, 1);
+            this.TLP_LeftMenu.Controls.Add(this.Image_Step3, 0, 2);
+            this.TLP_LeftMenu.Controls.Add(this.Image_Step4, 0, 3);
+            this.TLP_LeftMenu.Location = new System.Drawing.Point(0, 0);
+            this.TLP_LeftMenu.Margin = new System.Windows.Forms.Padding(0);
+            this.TLP_LeftMenu.Name = "TLP_LeftMenu";
+            this.TLP_LeftMenu.RowCount = 9;
+            this.TLP_LeftMenu.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 37F));
+            this.TLP_LeftMenu.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 37F));
+            this.TLP_LeftMenu.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 37F));
+            this.TLP_LeftMenu.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 37F));
+            this.TLP_LeftMenu.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 37F));
+            this.TLP_LeftMenu.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 37F));
+            this.TLP_LeftMenu.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            this.TLP_LeftMenu.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            this.TLP_LeftMenu.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            this.TLP_LeftMenu.Size = new System.Drawing.Size(199, 153);
+            this.TLP_LeftMenu.TabIndex = 1055;
+            // 
+            // Image_Step1
+            // 
+            this.Image_Step1.Appearance.BackColor = System.Drawing.Color.Lavender;
+            this.Image_Step1.Appearance.Font = new System.Drawing.Font("맑은 고딕", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
+            this.Image_Step1.Appearance.GradientMode = System.Drawing.Drawing2D.LinearGradientMode.Vertical;
+            this.Image_Step1.Appearance.Options.UseBackColor = true;
+            this.Image_Step1.Appearance.Options.UseFont = true;
+            this.Image_Step1.Appearance.Options.UseTextOptions = true;
+            this.Image_Step1.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Near;
+            this.Image_Step1.ButtonStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
+            this.Image_Step1.Cursor = System.Windows.Forms.Cursors.Default;
+            this.Image_Step1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("Image_Step1.ImageOptions.Image")));
+            this.Image_Step1.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.MiddleRight;
+            this.Image_Step1.Location = new System.Drawing.Point(1, 1);
+            this.Image_Step1.LookAndFeel.SkinName = "Office 2016 Colorful";
+            this.Image_Step1.LookAndFeel.UseDefaultLookAndFeel = false;
+            this.Image_Step1.Margin = new System.Windows.Forms.Padding(0);
+            this.Image_Step1.Name = "Image_Step1";
+            this.Image_Step1.Padding = new System.Windows.Forms.Padding(10, 0, 10, 0);
+            this.Image_Step1.ShowFocusRectangle = DevExpress.Utils.DefaultBoolean.False;
+            this.Image_Step1.Size = new System.Drawing.Size(197, 37);
+            this.Image_Step1.TabIndex = 1042;
+            this.Image_Step1.Text = "물질 선택";
+            // 
+            // Image_Step2
+            // 
+            this.Image_Step2.Appearance.BackColor = System.Drawing.Color.Lavender;
+            this.Image_Step2.Appearance.Font = new System.Drawing.Font("맑은 고딕", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
+            this.Image_Step2.Appearance.GradientMode = System.Drawing.Drawing2D.LinearGradientMode.Vertical;
+            this.Image_Step2.Appearance.Options.UseBackColor = true;
+            this.Image_Step2.Appearance.Options.UseFont = true;
+            this.Image_Step2.Appearance.Options.UseTextOptions = true;
+            this.Image_Step2.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Near;
+            this.Image_Step2.ButtonStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
+            this.Image_Step2.Cursor = System.Windows.Forms.Cursors.Default;
+            this.Image_Step2.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("Image_Step2.ImageOptions.Image")));
+            this.Image_Step2.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.MiddleRight;
+            this.Image_Step2.Location = new System.Drawing.Point(1, 39);
+            this.Image_Step2.LookAndFeel.SkinName = "Office 2016 Colorful";
+            this.Image_Step2.LookAndFeel.UseDefaultLookAndFeel = false;
+            this.Image_Step2.Margin = new System.Windows.Forms.Padding(0);
+            this.Image_Step2.Name = "Image_Step2";
+            this.Image_Step2.Padding = new System.Windows.Forms.Padding(10, 0, 10, 0);
+            this.Image_Step2.ShowFocusRectangle = DevExpress.Utils.DefaultBoolean.False;
+            this.Image_Step2.Size = new System.Drawing.Size(197, 37);
+            this.Image_Step2.TabIndex = 1043;
+            this.Image_Step2.Text = "노출 시나리오 결정";
+            // 
+            // Image_Step3
+            // 
+            this.Image_Step3.Appearance.BackColor = System.Drawing.Color.Lavender;
+            this.Image_Step3.Appearance.Font = new System.Drawing.Font("맑은 고딕", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
+            this.Image_Step3.Appearance.GradientMode = System.Drawing.Drawing2D.LinearGradientMode.Vertical;
+            this.Image_Step3.Appearance.Options.UseBackColor = true;
+            this.Image_Step3.Appearance.Options.UseFont = true;
+            this.Image_Step3.Appearance.Options.UseTextOptions = true;
+            this.Image_Step3.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Near;
+            this.Image_Step3.ButtonStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
+            this.Image_Step3.Cursor = System.Windows.Forms.Cursors.Default;
+            this.Image_Step3.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("Image_Step3.ImageOptions.Image")));
+            this.Image_Step3.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.MiddleRight;
+            this.Image_Step3.Location = new System.Drawing.Point(1, 77);
+            this.Image_Step3.LookAndFeel.SkinName = "Office 2016 Colorful";
+            this.Image_Step3.LookAndFeel.UseDefaultLookAndFeel = false;
+            this.Image_Step3.Margin = new System.Windows.Forms.Padding(0);
+            this.Image_Step3.Name = "Image_Step3";
+            this.Image_Step3.Padding = new System.Windows.Forms.Padding(10, 0, 10, 0);
+            this.Image_Step3.ShowFocusRectangle = DevExpress.Utils.DefaultBoolean.False;
+            this.Image_Step3.Size = new System.Drawing.Size(197, 37);
+            this.Image_Step3.TabIndex = 1044;
+            this.Image_Step3.Text = "노출계수 입력";
+            // 
+            // Image_Step4
+            // 
+            this.Image_Step4.Appearance.BackColor = System.Drawing.Color.Lavender;
+            this.Image_Step4.Appearance.Font = new System.Drawing.Font("맑은 고딕", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
+            this.Image_Step4.Appearance.GradientMode = System.Drawing.Drawing2D.LinearGradientMode.Vertical;
+            this.Image_Step4.Appearance.Options.UseBackColor = true;
+            this.Image_Step4.Appearance.Options.UseFont = true;
+            this.Image_Step4.Appearance.Options.UseTextOptions = true;
+            this.Image_Step4.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Near;
+            this.Image_Step4.ButtonStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
+            this.Image_Step4.Cursor = System.Windows.Forms.Cursors.Default;
+            this.Image_Step4.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("Image_Step4.ImageOptions.Image")));
+            this.Image_Step4.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.MiddleRight;
+            this.Image_Step4.Location = new System.Drawing.Point(1, 115);
+            this.Image_Step4.LookAndFeel.SkinName = "Office 2016 Colorful";
+            this.Image_Step4.LookAndFeel.UseDefaultLookAndFeel = false;
+            this.Image_Step4.Margin = new System.Windows.Forms.Padding(0);
+            this.Image_Step4.Name = "Image_Step4";
+            this.Image_Step4.Padding = new System.Windows.Forms.Padding(10, 0, 10, 0);
+            this.Image_Step4.ShowFocusRectangle = DevExpress.Utils.DefaultBoolean.False;
+            this.Image_Step4.Size = new System.Drawing.Size(197, 37);
+            this.Image_Step4.TabIndex = 1045;
+            this.Image_Step4.Text = "노출평가 결과";
+            // 
+            // pictureBox_LeftMenu
+            // 
+            this.pictureBox_LeftMenu.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left)));
+            this.pictureBox_LeftMenu.BackColor = System.Drawing.Color.GhostWhite;
+            this.pictureBox_LeftMenu.Location = new System.Drawing.Point(0, 0);
+            this.pictureBox_LeftMenu.Name = "pictureBox_LeftMenu";
+            this.pictureBox_LeftMenu.Size = new System.Drawing.Size(200, 600);
+            this.pictureBox_LeftMenu.TabIndex = 1049;
+            this.pictureBox_LeftMenu.TabStop = false;
+            // 
+            // P1_ExposureEdit
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.Controls.Add(this.TLP_LeftMenu);
+            this.Controls.Add(this.Panel_Title);
+            this.Controls.Add(this.Panel_Sub);
+            this.Controls.Add(this.pictureBox_LeftMenu);
+            this.Font = new System.Drawing.Font("맑은 고딕", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
+            this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.Name = "P1_ExposureEdit";
+            this.Size = new System.Drawing.Size(1000, 600);
+            this.Load += new System.EventHandler(this.P1_ExposureEdit_Load);
+            this.TLP_LeftMenu.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox_LeftMenu)).EndInit();
+            this.ResumeLayout(false);
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.PictureBox pictureBox_LeftMenu;
+        internal System.Windows.Forms.Panel Panel_Title;
+        private System.Windows.Forms.Panel Panel_Sub;
+        private System.Windows.Forms.TableLayoutPanel TLP_LeftMenu;
+        internal DevExpress.XtraEditors.SimpleButton Image_Step1;
+        internal DevExpress.XtraEditors.SimpleButton Image_Step2;
+        internal DevExpress.XtraEditors.SimpleButton Image_Step3;
+        internal DevExpress.XtraEditors.SimpleButton Image_Step4;
+    }
+}

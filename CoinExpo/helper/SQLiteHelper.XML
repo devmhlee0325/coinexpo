@@ -1,0 +1,176 @@
+﻿<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>SQLiteHelper</name>
+    </assembly>
+    <members>
+        <member name="M:SQLiteHelper.LoadingForm.OpenForm">
+            <summary>
+            LOADING OPEN
+            </summary>
+        </member>
+        <member name="M:SQLiteHelper.LoadingForm.CloseForm">
+            <summary>
+            LOADING CLOSE
+            </summary>
+        </member>
+        <member name="M:SQLiteHelper.LoadingForm.EditText(System.String,System.String)">
+            <summary>
+            LOADING TEXT 변경
+            </summary>
+            <param name="label_main">LOADING 제목</param>
+            <param name="label_sub">LOADING 내용</param>
+        </member>
+        <member name="F:SQLiteHelper.LoadingForm.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:SQLiteHelper.LoadingForm.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:SQLiteHelper.LoadingForm.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="M:SQLiteHelper.SQLiteCopyDB.#ctor">
+            <summary>
+            System Database/Use Database 비교
+            </summary>
+        </member>
+        <member name="M:SQLiteHelper.SQLiteCopyDB.DBUpdate">
+            <summary>
+            Database 버전 비교
+            </summary>
+        </member>
+        <member name="M:SQLiteHelper.SQLiteCopyDB.DBCopy">
+            <summary>
+            Database 일치 비교
+            </summary>
+        </member>
+        <member name="M:SQLiteHelper.SQLQueryDivide.Save(System.String,System.String,System.Int32,System.Int32)">
+            <summary>
+            쿼리문 분할 실행
+            </summary>
+            <param name="sql">SQL QUERY 실행문</param>
+            <param name="sql_default">SQL QUERY 선언문</param>
+            <param name="row">현재 ROW</param>
+            <param name="div">분할기준 ROW</param>
+            <returns></returns>
+        </member>
+        <member name="M:SQLiteHelper.SQLQueryDivide.Save(System.String,System.String,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            쿼리문 분할 실행
+            </summary>
+            <param name="sql">SQL QUERY 실행문</param>
+            <param name="sql_default">SQL QUERY 선언문</param>
+            <param name="row">현재 ROW</param>
+            <param name="row_max">최대 ROW</param>
+            <param name="div">분할기준 ROW</param>
+            <returns></returns>
+        </member>
+        <member name="M:SQLiteHelper.SQLQueryDivide.Save(System.String,System.String,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32)">
+            <summary>
+            
+            </summary>
+            <param name="sql">SQL QUERY 실행문</param>
+            <param name="sql_default">SQL QUERY 선언문</param>
+            <param name="row">현재 ROW</param>
+            <param name="col">현재 COLUMN</param>
+            <param name="row_max">최대 ROW</param>
+            <param name="col_max">최대 COLUMN</param>
+            <param name="div">분할기준 ROW</param>
+            <returns></returns>
+        </member>
+        <member name="M:SQLiteHelper.SQLQueryExecute.SetPassword(System.Boolean)">
+            <summary>
+            암호설정 여부
+            </summary>
+            <param name="PW_FLAG">TRUE OR FALSE</param>
+            <returns></returns>
+        </member>
+        <member name="M:SQLiteHelper.SQLQueryExecute.LoadQuery(System.String)">
+            <summary>
+            SQL QUERY 호출(DATASET)
+            </summary>
+            <param name="sql">SQL QUERY 실행문</param>
+            <returns></returns>
+        </member>
+        <member name="M:SQLiteHelper.SQLQueryExecute.LoadQueryTable(System.String)">
+            <summary>
+            SQL QUERY 호출(DATATABLE)
+            </summary>
+            <param name="sql">SQL QUERY 실행문</param>
+            <returns></returns>
+        </member>
+        <member name="M:SQLiteHelper.SQLQueryExecute.RunQuery(System.String)">
+            <summary>
+            SQL QUERY 실행
+            </summary>
+            <param name="sql">SQL QUERY 실행문</param>
+        </member>
+        <member name="M:SQLiteHelper.SQLQueryExecute.SaveQuery(System.String)">
+            <summary>
+            SQL QUERY 실행(트랜잭션)
+            </summary>
+            <param name="sql">SQL QUERY 실행문</param>
+        </member>
+        <member name="M:SQLiteHelper.SQLQueryExecute.SaveQuery(System.Windows.Forms.Form,System.String)">
+            <summary>
+            SQL QUERY 실행(트랜잭션, 로딩FORM)
+            </summary>
+            <param name="main">MAIN FORM</param>
+            <param name="sql">SQL QUERY 실행문</param>
+        </member>
+        <member name="M:SQLiteHelper.SQLQueryOption.Insert(System.String)">
+            <summary>
+            SQL QUERY 반영 VALIDATION
+            </summary>
+            <param name="data"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SQLiteHelper.SQLQueryOption.InsertDefault(System.String,System.String)">
+            <summary>
+            SQL QUERY 반영 기본값 VALIDATION
+            </summary>
+            <param name="data"></param>
+            <param name="def_value"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SQLiteHelper.SQLQueryOption.Equal(System.String)">
+            <summary>
+            SQL QUERY 조회(EQUAL) VALIDATION
+            </summary>
+            <param name="data"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SQLiteHelper.SQLQueryOption.Like(System.String)">
+            <summary>
+            SQL QUERY 조회(LIKE) VALIDATION
+            </summary>
+            <param name="data"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SQLiteHelper.SQLQueryOption.SearchCharacter(System.String,System.String)">
+            <summary>
+            SQL QUERY 단어별 조회(단어 연결)
+            </summary>
+            <param name="column_name"></param>
+            <param name="str"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SQLiteHelper.SQLQueryOption.SearchCharacterCHR(System.String,System.String)">
+            <summary>
+            SQL QUERY 단어별 조회(단어 분리)
+            </summary>
+            <param name="column_name"></param>
+            <param name="str"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

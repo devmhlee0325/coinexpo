@@ -1,0 +1,310 @@
+﻿<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>FluentForm</name>
+    </assembly>
+    <members>
+        <member name="T:FluentForm.FluentMessageBox">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:FluentForm.FM_Fluent">
+            <summary>
+            DevExpress Fluent Form
+            </summary>
+        </member>
+        <member name="M:FluentForm.FM_Fluent.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:FluentForm.FM_Fluent.ExtendNavigationControlToFormTitle">
+            <summary>
+            상단 제목표시줄 프로그램명 관련
+            </summary>
+        </member>
+        <member name="M:FluentForm.FM_Fluent.FormResize(System.Windows.Forms.Panel)">
+            <summary>
+            Form Size 변경(Panel)
+            </summary>
+            <param name="panel"></param>
+        </member>
+        <member name="M:FluentForm.FM_Fluent.FormResize(System.Windows.Forms.UserControl)">
+            <summary>
+            Form Size 변경(UserControl)
+            </summary>
+            <param name="panel"></param>
+        </member>
+        <member name="M:FluentForm.FM_Fluent.GetTitleBarHeight">
+            <summary>
+            상단바 높이
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FluentForm.FM_Fluent.GetTopBarHeight">
+            <summary>
+            TopMenu 높이
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FluentForm.FM_Fluent.GetButtomBarHeight">
+            <summary>
+            ButtomMenu 상태표시줄 높이
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:FluentForm.FM_Fluent.AccordionVisible(System.Boolean)">
+            <summary>
+            Accordion 노출 여부
+            </summary>
+            <param name="flag"></param>
+        </member>
+        <member name="M:FluentForm.FM_Fluent.Init_SetAccordion(System.String)">
+            <summary>
+            Accordion 초기화
+            </summary>
+            <param name="title">Accordion Title</param>
+        </member>
+        <member name="M:FluentForm.FM_Fluent.AccordionState(DevExpress.XtraBars.Navigation.AccordionControlState)">
+            <summary>
+            
+            </summary>
+            <param name="state"></param>
+        </member>
+        <member name="M:FluentForm.FM_Fluent.AccordionElementClear">
+            <summary>
+            AccordionElement Clear
+            </summary>
+        </member>
+        <member name="M:FluentForm.FM_Fluent.AccordionElementAdd(DevExpress.XtraBars.Navigation.AccordionControlElement)">
+            <summary>
+            AccordionElement Add
+            </summary>
+            <param name="ctrl"></param>
+        </member>
+        <member name="M:FluentForm.FM_Fluent.Init_VisibleTopBar(System.Boolean)">
+            <summary>
+            
+            </summary>
+            <param name="flag"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FluentForm.FM_Fluent.Init_BarMainItem(DevExpress.XtraBars.BarSubItem,System.Int32,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="item"></param>
+            <param name="id"></param>
+            <param name="catpion"></param>
+        </member>
+        <member name="M:FluentForm.FM_Fluent.Init_BarSubItem(DevExpress.XtraBars.BarButtonItem,System.Int32,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="item"></param>
+            <param name="id"></param>
+            <param name="catpion"></param>
+        </member>
+        <member name="M:FluentForm.FM_Fluent.Init_BarCheckItem(DevExpress.XtraBars.BarCheckItem,System.Int32,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="item"></param>
+            <param name="id"></param>
+            <param name="catpion"></param>
+            <returns></returns>
+        </member>
+        <member name="M:FluentForm.FM_Fluent.AddBarManager(DevExpress.XtraBars.BarItem[])">
+            <summary>
+            BarMenu Depth1
+            </summary>
+            <param name="items"></param>
+        </member>
+        <member name="M:FluentForm.FM_Fluent.AddBarMainItem(DevExpress.XtraBars.BarSubItem,DevExpress.XtraBars.BarItem[])">
+            <summary>
+            
+            </summary>
+            <param name="item"></param>
+            <param name="items"></param>
+        </member>
+        <member name="M:FluentForm.FM_Fluent.AddBarBottomItem(DevExpress.XtraBars.BarStaticItem)">
+            <summary>
+            
+            </summary>
+            <param name="item"></param>
+        </member>
+        <member name="F:FluentForm.FM_Fluent.components">
+            <summary>
+            Required designer Variable.
+            </summary>
+        </member>
+        <member name="M:FluentForm.FM_Fluent.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:FluentForm.FM_Fluent.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="T:FluentForm.FS_XtraForm">
+            <summary>
+            DevExpress Sub Form
+            </summary>
+        </member>
+        <member name="M:FluentForm.FS_XtraForm.#ctor">
+            <summary>
+            초기화
+            </summary>
+        </member>
+        <member name="M:FluentForm.FS_XtraForm.#ctor(System.Windows.Forms.UserControl)">
+            <summary>
+            초기화
+            </summary>
+            <param name="panel"></param>
+        </member>
+        <member name="M:FluentForm.FS_XtraForm.TitleName(System.String)">
+            <summary>
+            Form Title Name 설정
+            </summary>
+            <param name="name"></param>
+        </member>
+        <member name="M:FluentForm.FS_XtraForm.FixFormSize(System.Boolean)">
+            <summary>
+            Form 고정(ControlBox, Sizeable)
+            </summary>
+            <param name="flag"></param>
+        </member>
+        <member name="F:FluentForm.FS_XtraForm.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:FluentForm.FS_XtraForm.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:FluentForm.FS_XtraForm.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="M:FluentForm.FS_XtraForm_Magnet.#ctor">
+            <summary>
+            초기화
+            </summary>
+        </member>
+        <member name="M:FluentForm.FS_XtraForm_Magnet.#ctor(System.Windows.Forms.UserControl,System.Boolean)">
+            <summary>
+            초기화 (자석Form)
+            </summary>
+            <param name="panel"></param>
+            <param name="flag_dock">Dock 여부</param>
+        </member>
+        <member name="M:FluentForm.FS_XtraForm_Magnet.TitleName(System.String)">
+            <summary>
+            Form Title Name 설정
+            </summary>
+            <param name="name"></param>
+        </member>
+        <member name="M:FluentForm.FS_XtraForm_Magnet.FixFormSize(System.Boolean)">
+            <summary>
+            Form 고정(ControlBox, Sizeable)
+            </summary>
+            <param name="flag"></param>
+        </member>
+        <member name="M:FluentForm.FS_XtraForm_Magnet.WndProc(System.Windows.Forms.Message@)">
+            <summary>
+            WndProc
+            </summary>
+            <param name="m"></param>
+        </member>
+        <member name="F:FluentForm.FS_XtraForm_Magnet.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:FluentForm.FS_XtraForm_Magnet.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:FluentForm.FS_XtraForm_Magnet.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="M:FluentForm.Program.Main">
+            <summary>
+            The main entry point for the application.
+            </summary>
+        </member>
+        <member name="F:FluentForm.FS_MessageBox.components">
+            <summary> 
+            필수 디자이너 변수입니다.
+            </summary>
+        </member>
+        <member name="M:FluentForm.FS_MessageBox.Dispose(System.Boolean)">
+            <summary> 
+            사용 중인 모든 리소스를 정리합니다.
+            </summary>
+            <param name="disposing">관리되는 리소스를 삭제해야 하면 true이고, 그렇지 않으면 false입니다.</param>
+        </member>
+        <member name="M:FluentForm.FS_MessageBox.InitializeComponent">
+            <summary> 
+            디자이너 지원에 필요한 메서드입니다. 
+            이 메서드의 내용을 코드 편집기로 수정하지 마세요.
+            </summary>
+        </member>
+        <member name="T:FluentForm.SetMagnetForm">
+            <summary>
+            출처: https://devsalix.tistory.com/6 [Programing Story's:티스토리]
+            </summary>
+        </member>
+        <member name="T:FluentForm.Properties.Resources">
+            <summary>
+              지역화된 문자열 등을 찾기 위한 강력한 형식의 리소스 클래스입니다.
+            </summary>
+        </member>
+        <member name="P:FluentForm.Properties.Resources.ResourceManager">
+            <summary>
+              이 클래스에서 사용하는 캐시된 ResourceManager 인스턴스를 반환합니다.
+            </summary>
+        </member>
+        <member name="P:FluentForm.Properties.Resources.Culture">
+            <summary>
+              이 강력한 형식의 리소스 클래스를 사용하여 모든 리소스 조회에 대해 현재 스레드의 CurrentUICulture 속성을
+              재정의합니다.
+            </summary>
+        </member>
+        <member name="P:FluentForm.Properties.Resources.icon_128x128">
+            <summary>
+              (아이콘)과(와) 유사한 System.Drawing.Icon 형식의 지역화된 리소스를 찾습니다.
+            </summary>
+        </member>
+        <member name="P:FluentForm.Properties.Resources.icon_16x16">
+            <summary>
+              (아이콘)과(와) 유사한 System.Drawing.Icon 형식의 지역화된 리소스를 찾습니다.
+            </summary>
+        </member>
+        <member name="P:FluentForm.Properties.Resources.icon02_128x128">
+            <summary>
+              (아이콘)과(와) 유사한 System.Drawing.Icon 형식의 지역화된 리소스를 찾습니다.
+            </summary>
+        </member>
+        <member name="P:FluentForm.Properties.Resources.icon02_16x16">
+            <summary>
+              (아이콘)과(와) 유사한 System.Drawing.Icon 형식의 지역화된 리소스를 찾습니다.
+            </summary>
+        </member>
+    </members>
+</doc>

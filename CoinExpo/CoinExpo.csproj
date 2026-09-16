@@ -1,0 +1,650 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{4925F891-2356-4FAA-BC00-C9306669AF12}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>CoinExpo</RootNamespace>
+    <AssemblyName>CoinExpo</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>icon_big.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup>
+    <Reference Include="DevExpress.Charts.v20.2.Core, Version=20.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Data.Desktop.v20.2, Version=20.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Data.v20.2, Version=20.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Printing.v20.2.Core, Version=20.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v20.2, Version=20.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v20.2.UI, Version=20.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraBars.v20.2, Version=20.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>dll\DevExpress.XtraBars.v20.2.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v20.2, Version=20.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v20.2.Extensions, Version=20.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v20.2.UI, Version=20.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v20.2.Wizard, Version=20.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraEditors.v20.2, Version=20.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGrid.v20.2, Version=20.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>dll\DevExpress.XtraGrid.v20.2.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraLayout.v20.2, Version=20.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>dll\DevExpress.XtraLayout.v20.2.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraPrinting.v20.2, Version=20.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraReports.v20.2, Version=20.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v20.2.Extensions, Version=20.2.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpressHelper">
+      <HintPath>helper\DevExpressHelper.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="FarPoint.CalcEngine, Version=14.45.20201.0, Culture=neutral, PublicKeyToken=327c3516b1b18457" />
+    <Reference Include="FarPoint.Excel, Version=14.45.20201.0, Culture=neutral, PublicKeyToken=327c3516b1b18457" />
+    <Reference Include="FarPoint.Localization, Version=14.45.20201.0, Culture=neutral, PublicKeyToken=327c3516b1b18457" />
+    <Reference Include="FarPoint.PDF, Version=14.45.20201.0, Culture=neutral, PublicKeyToken=327c3516b1b18457" />
+    <Reference Include="FarPoint.PluginCalendar.WinForms, Version=14.45.20201.0, Culture=neutral, PublicKeyToken=327c3516b1b18457" />
+    <Reference Include="FarPoint.Win, Version=14.45.20201.0, Culture=neutral, PublicKeyToken=327c3516b1b18457" />
+    <Reference Include="FarPoint.Win.Chart, Version=14.45.20201.0, Culture=neutral, PublicKeyToken=327c3516b1b18457" />
+    <Reference Include="FarPoint.Win.Spread, Version=14.45.20201.0, Culture=neutral, PublicKeyToken=327c3516b1b18457, processorArchitecture=MSIL" />
+    <Reference Include="FluentForm">
+      <HintPath>helper\FluentForm.dll</HintPath>
+    </Reference>
+    <Reference Include="GrapeCity.CalcEngine, Version=14.45.20201.0, Culture=neutral, PublicKeyToken=327c3516b1b18457" />
+    <Reference Include="GrapeCity.Spreadsheet, Version=14.45.20201.0, Culture=neutral, PublicKeyToken=327c3516b1b18457" />
+    <Reference Include="GrapeCity.Spreadsheet.Win, Version=14.45.20201.0, Culture=neutral, PublicKeyToken=327c3516b1b18457" />
+    <Reference Include="GrapeCity.Win.PluginInputMan, Version=14.45.20201.0, Culture=neutral, PublicKeyToken=327c3516b1b18457, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Office.Interop.Excel.15.0.4795.1001\lib\net20\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="SpreadHelper">
+      <HintPath>helper\SpreadHelper.dll</HintPath>
+    </Reference>
+    <Reference Include="SQLiteHelper">
+      <HintPath>helper\SQLiteHelper.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.SQLite, Version=1.0.103.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Data.SQLite.Core.1.0.103\lib\net46\System.Data.SQLite.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data.SQLite.EF6, Version=1.0.103.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Data.SQLite.EF6.1.0.103\lib\net46\System.Data.SQLite.EF6.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data.SQLite.Linq, Version=1.0.103.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Data.SQLite.Linq.1.0.103\lib\net46\System.Data.SQLite.Linq.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WinFormHelper">
+      <HintPath>helper\WinFormHelper.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="0_Form\F_LoginView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="0_Form\F_LoginView.Designer.cs">
+      <DependentUpon>F_LoginView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="2_Material\P2_Material_Basic.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="2_Material\P2_Material_Basic.Designer.cs">
+      <DependentUpon>P2_Material_Basic.cs</DependentUpon>
+    </Compile>
+    <Compile Include="2_Material\P2_Material_Phychem.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="2_Material\P2_Material_Phychem.Designer.cs">
+      <DependentUpon>P2_Material_Phychem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="2_Material\P2_Material_Toxic.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="2_Material\P2_Material_Toxic.Designer.cs">
+      <DependentUpon>P2_Material_Toxic.cs</DependentUpon>
+    </Compile>
+    <Compile Include="2_Material\P2_Material_Content.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="2_Material\P2_Material_Content.Designer.cs">
+      <DependentUpon>P2_Material_Content.cs</DependentUpon>
+    </Compile>
+    <Compile Include="2_Material\P2_Material_Classified.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="2_Material\P2_Material_Classified.Designer.cs">
+      <DependentUpon>P2_Material_Classified.cs</DependentUpon>
+    </Compile>
+    <Compile Include="2_Material\P3_Material_Content.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="2_Material\P3_Material_Content.Designer.cs">
+      <DependentUpon>P3_Material_Content.cs</DependentUpon>
+    </Compile>
+    <Compile Include="2_Material\P2_Material_Cancer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="2_Material\P2_Material_Cancer.Designer.cs">
+      <DependentUpon>P2_Material_Cancer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="2_Material\P3_Material_HazardCategory.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="2_Material\P3_Material_HazardCategory.Designer.cs">
+      <DependentUpon>P3_Material_HazardCategory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="3_Product\F_Material_Search.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="3_Product\F_Material_Search.Designer.cs">
+      <DependentUpon>F_Material_Search.cs</DependentUpon>
+    </Compile>
+    <Compile Include="4_Exposure\F_Exposure_Search.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="4_Exposure\F_Exposure_Search.Designer.cs">
+      <DependentUpon>F_Exposure_Search.cs</DependentUpon>
+    </Compile>
+    <Compile Include="4_Exposure\P1_ExposureEdit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="4_Exposure\P1_ExposureEdit.Designer.cs">
+      <DependentUpon>P1_ExposureEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="4_Exposure\P2_Exposure_Add.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="4_Exposure\P2_Exposure_Add.Designer.cs">
+      <DependentUpon>P2_Exposure_Add.cs</DependentUpon>
+    </Compile>
+    <Compile Include="4_Exposure\P2_Exposure_Input.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="4_Exposure\P2_Exposure_Input.Designer.cs">
+      <DependentUpon>P2_Exposure_Input.cs</DependentUpon>
+    </Compile>
+    <Compile Include="4_Exposure\P2_Exposure_Model.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="4_Exposure\P2_Exposure_Model.Designer.cs">
+      <DependentUpon>P2_Exposure_Model.cs</DependentUpon>
+    </Compile>
+    <Compile Include="4_Exposure\P2_Exposure_Model2.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="4_Exposure\P2_Exposure_Model2.Designer.cs">
+      <DependentUpon>P2_Exposure_Model2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="4_Exposure\P2_Exposure_Result.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="4_Exposure\P2_Exposure_Result.Designer.cs">
+      <DependentUpon>P2_Exposure_Result.cs</DependentUpon>
+    </Compile>
+    <Compile Include="5_Evaluation\BoxPlotDataPoint.cs" />
+    <Compile Include="5_Evaluation\ChartDataSetting.cs" />
+    <Compile Include="5_Evaluation\EvaluationChartManager.cs" />
+    <Compile Include="5_Evaluation\EvaluationModel.cs" />
+    <Compile Include="5_Evaluation\FileDownLoad.cs" />
+    <Compile Include="5_Evaluation\F_ViewProduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="5_Evaluation\F_ViewProduct.Designer.cs">
+      <DependentUpon>F_ViewProduct.cs</DependentUpon>
+    </Compile>
+    <Compile Include="5_Evaluation\P_Evaluation.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="5_Evaluation\P_Evaluation.Designer.cs">
+      <DependentUpon>P_Evaluation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="6_Report\R0_Bdy_Report.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="6_Report\R0_Bdy_Report.designer.cs">
+      <DependentUpon>R0_Bdy_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Function\ArrayHelper.cs" />
+    <Compile Include="Function\CodeManager.cs" />
+    <Compile Include="Function\ComboBoxHelper.cs" />
+    <Compile Include="Function\ControlHelper.cs" />
+    <Compile Include="Function\Fn_InputFormulaImage.cs" />
+    <Compile Include="Function\PythonExeHelper.cs" />
+    <Compile Include="Function\TableHelper.cs" />
+    <Compile Include="PanelManager\SetAccordion.cs" />
+    <Compile Include="PanelManager\SetPanel.cs" />
+    <Compile Include="PanelManager\SetTopButton.cs" />
+    <Compile Include="PanelManager\SetTopMenu.cs" />
+    <Compile Include="PanelManager\SetTopTitle.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="0_Form\P0_MainPanel.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="0_Form\P0_MainPanel.Designer.cs">
+      <DependentUpon>P0_MainPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1_Introduce\P_StartImage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="1_Introduce\P_StartImage.Designer.cs">
+      <DependentUpon>P_StartImage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="0_PanelSub\P_TopButton.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="0_PanelSub\P_TopButton.Designer.cs">
+      <DependentUpon>P_TopButton.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1_Introduce\P_SystemIntro.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="1_Introduce\P_SystemIntro.Designer.cs">
+      <DependentUpon>P_SystemIntro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="0_PanelSub\P_TopTitle.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="0_PanelSub\P_TopTitle.Designer.cs">
+      <DependentUpon>P_TopTitle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="0_Form\P1_MainView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="0_Form\P1_MainView.Designer.cs">
+      <DependentUpon>P1_MainView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="2_Material\P1_MaterialEdit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="2_Material\P1_MaterialEdit.Designer.cs">
+      <DependentUpon>P1_MaterialEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="2_Material\P_MaterialList.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="2_Material\P_MaterialList.Designer.cs">
+      <DependentUpon>P_MaterialList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="2_Material\P1_MaterialView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="2_Material\P1_MaterialView.Designer.cs">
+      <DependentUpon>P1_MaterialView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="3_Product\P1_AddProduct.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="3_Product\P1_AddProduct.Designer.cs">
+      <DependentUpon>P1_AddProduct.cs</DependentUpon>
+    </Compile>
+    <Compile Include="3_Product\P_ProductList.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="3_Product\P_ProductList.Designer.cs">
+      <DependentUpon>P_ProductList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="3_Product\P1_ViewProduct.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="3_Product\P1_ViewProduct.Designer.cs">
+      <DependentUpon>P1_ViewProduct.cs</DependentUpon>
+    </Compile>
+    <Compile Include="4_Exposure\P_ExposureList.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="4_Exposure\P_ExposureList.Designer.cs">
+      <DependentUpon>P_ExposureList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Query\Exposure.cs" />
+    <Compile Include="Query\Material.cs" />
+    <Compile Include="Resource.cs" />
+    <Compile Include="Variable.cs" />
+    <EmbeddedResource Include="0_Form\F_LoginView.resx">
+      <DependentUpon>F_LoginView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="0_PanelSub\P_TopTitle.resx">
+      <DependentUpon>P_TopTitle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="2_Material\P1_MaterialEdit.resx">
+      <DependentUpon>P1_MaterialEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="2_Material\P1_MaterialView.resx">
+      <DependentUpon>P1_MaterialView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="2_Material\P3_Material_HazardCategory.resx">
+      <DependentUpon>P3_Material_HazardCategory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="2_Material\P_MaterialList.resx">
+      <DependentUpon>P_MaterialList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="3_Product\F_Material_Search.resx">
+      <DependentUpon>F_Material_Search.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="3_Product\P1_AddProduct.resx">
+      <DependentUpon>P1_AddProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="3_Product\P1_ViewProduct.resx">
+      <DependentUpon>P1_ViewProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="3_Product\P_ProductList.resx">
+      <DependentUpon>P_ProductList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="2_Material\P2_Material_Basic.resx">
+      <DependentUpon>P2_Material_Basic.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="2_Material\P2_Material_Phychem.resx">
+      <DependentUpon>P2_Material_Phychem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="2_Material\P2_Material_Toxic.resx">
+      <DependentUpon>P2_Material_Toxic.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="2_Material\P2_Material_Content.resx">
+      <DependentUpon>P2_Material_Content.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="2_Material\P2_Material_Classified.resx">
+      <DependentUpon>P2_Material_Classified.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="2_Material\P3_Material_Content.resx">
+      <DependentUpon>P3_Material_Content.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="2_Material\P2_Material_Cancer.resx">
+      <DependentUpon>P2_Material_Cancer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="4_Exposure\F_Exposure_Search.resx">
+      <DependentUpon>F_Exposure_Search.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="4_Exposure\P1_ExposureEdit.resx">
+      <DependentUpon>P1_ExposureEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="4_Exposure\P2_Exposure_Add.resx">
+      <DependentUpon>P2_Exposure_Add.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="4_Exposure\P2_Exposure_Input.resx">
+      <DependentUpon>P2_Exposure_Input.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="4_Exposure\P2_Exposure_Model.resx">
+      <DependentUpon>P2_Exposure_Model.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="4_Exposure\P2_Exposure_Model2.resx">
+      <DependentUpon>P2_Exposure_Model2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="4_Exposure\P2_Exposure_Result.resx">
+      <DependentUpon>P2_Exposure_Result.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="4_Exposure\P_ExposureList.resx">
+      <DependentUpon>P_ExposureList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="5_Evaluation\F_ViewProduct.resx">
+      <DependentUpon>F_ViewProduct.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="5_Evaluation\P_Evaluation.resx">
+      <DependentUpon>P_Evaluation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="6_Report\R0_Bdy_Report.resx">
+      <DependentUpon>R0_Bdy_Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="0_Form\P0_MainPanel.resx">
+      <DependentUpon>P0_MainPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1_Introduce\P_StartImage.resx">
+      <DependentUpon>P_StartImage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="0_PanelSub\P_TopButton.resx">
+      <DependentUpon>P_TopButton.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1_Introduce\P_SystemIntro.resx">
+      <DependentUpon>P_SystemIntro.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="0_Form\P1_MainView.resx">
+      <DependentUpon>P1_MainView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="img\icon_big.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="img\main01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="img\main_bar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="img\main_title.png" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Content Include="icon_big.ico" />
+    <None Include="Resources\RsltSheetFormat.xml" />
+    <None Include="Resources\CumSheetFormat.xml" />
+    <None Include="img\Formula\SC_I08.png" />
+    <None Include="img\Formula\SC_N04.png" />
+    <None Include="img\System_Intro03.png" />
+    <None Include="img\Formula\SC_E01.PNG" />
+    <None Include="img\logout_mouseover.png" />
+    <None Include="img\logout.png" />
+    <None Include="img\login_mouseover.png" />
+    <None Include="img\login.png" />
+    <None Include="img\ExposureBtn\complete_press.png" />
+    <None Include="img\ExposureBtn\complete_mouseover.png" />
+    <None Include="img\ExposureBtn\complete.png" />
+    <None Include="Resources\info_16x16.png" />
+    <None Include="Resources\bo_security_permission.svg" />
+    <None Include="Resources\bo_customer.svg" />
+    <None Include="Resources\security_key1.svg" />
+    <None Include="Resources\mrs_16x16.png" />
+    <None Include="Resources\bopermission_16x161.png" />
+    <None Include="Resources\security_key.svg" />
+    <None Include="Resources\bopermission_16x16.png" />
+    <None Include="img\exposure_mouseover.png" />
+    <None Include="img\exposure.png" />
+    <None Include="img\menu05_on.png" />
+    <None Include="img\menu05_mouseover.png" />
+    <None Include="img\menu05.png" />
+    <None Include="img\menu04_on.png" />
+    <None Include="img\menu04_mouseover.png" />
+    <None Include="img\menu04.png" />
+    <None Include="img\menu03_on.png" />
+    <None Include="img\menu03_mouseover.png" />
+    <None Include="img\menu03.png" />
+    <None Include="img\menu02_on.png" />
+    <None Include="img\menu02_mouseover.png" />
+    <None Include="img\menu02.png" />
+    <None Include="img\menu01_on.png" />
+    <None Include="img\menu01_mouseover.png" />
+    <None Include="img\menu01.png" />
+    <None Include="img\Formula\SC_N08.PNG" />
+    <None Include="img\Formula\SC_N07.PNG" />
+    <None Include="img\Formula\SC_N06.PNG" />
+    <None Include="img\Formula\SC_N05.PNG" />
+    <None Include="img\Formula\SC_N03.PNG" />
+    <None Include="img\Formula\SC_N02.PNG" />
+    <None Include="img\Formula\SC_I07.PNG" />
+    <None Include="img\Formula\SC_I06.PNG" />
+    <None Include="img\Formula\SC_I05.PNG" />
+    <None Include="img\Formula\SC_I04.PNG" />
+    <None Include="img\Formula\SC_I03.PNG" />
+    <None Include="img\Formula\SC_I02.PNG" />
+    <None Include="img\Formula\SC_I01.PNG" />
+    <None Include="img\Formula\SC_C01.PNG" />
+    <None Include="img\graphdown_mouseover.png" />
+    <None Include="img\graphdown.png" />
+    <None Include="img\exceldown_mouseover.png" />
+    <None Include="img\exceldown.png" />
+    <None Include="img\ExposureBtn\start2.png" />
+    <None Include="img\ExposureBtn\start_press2.png" />
+    <None Include="img\ExposureBtn\start_mouseover2.png" />
+    <None Include="img\ExposureBtn\search_material.png" />
+    <None Include="img\ExposureBtn\search_materia_press.png" />
+    <None Include="img\ExposureBtn\search_materia_mouseover.png" />
+    <None Include="img\ExposureBtn\print_report2.png" />
+    <None Include="img\ExposureBtn\print_report_press2.png" />
+    <None Include="img\ExposureBtn\print_report_mouseover2.png" />
+    <None Include="img\ExposureBtn\download2.png" />
+    <None Include="img\ExposureBtn\download_press2.png" />
+    <None Include="img\ExposureBtn\download_mouseover2.png" />
+    <None Include="img\ExposureBtn\decision2.png" />
+    <None Include="img\ExposureBtn\decision_press2.png" />
+    <None Include="img\ExposureBtn\decision_mouseover2.png" />
+    <None Include="img\System_Intro02.png" />
+    <None Include="img\System_Intro01.png" />
+    <None Include="img\ExposureBtn\date_delete.png" />
+    <None Include="img\ExposureBtn\date_delete_press.png" />
+    <None Include="img\ExposureBtn\date_delete_mouseover.png" />
+    <None Include="img\ExposureBtn\data_refresh_press.png" />
+    <None Include="img\ExposureBtn\data_refresh_mouseover.png" />
+    <None Include="img\ExposureBtn\data_refresh.png" />
+    <None Include="img\ExposureBtn\start_press.png" />
+    <None Include="img\ExposureBtn\start_mouseover.png" />
+    <None Include="img\ExposureBtn\start.png" />
+    <None Include="img\ExposureBtn\search_middle_press.png" />
+    <None Include="img\ExposureBtn\search_middle_mouseover.png" />
+    <None Include="img\ExposureBtn\search_middle.png" />
+    <None Include="img\ExposureBtn\refresh_press.png" />
+    <None Include="img\ExposureBtn\refresh_mouseover.png" />
+    <None Include="img\ExposureBtn\refresh.png" />
+    <None Include="img\ExposureBtn\print_report_press.png" />
+    <None Include="img\ExposureBtn\print_report_mouseover.png" />
+    <None Include="img\ExposureBtn\print_report.png" />
+    <None Include="img\ExposureBtn\next_press.png" />
+    <None Include="img\ExposureBtn\next_mouseover.png" />
+    <None Include="img\ExposureBtn\next.png" />
+    <None Include="img\ExposureBtn\download_press.png" />
+    <None Include="img\ExposureBtn\download_mouseover.png" />
+    <None Include="img\ExposureBtn\download.png" />
+    <None Include="img\ExposureBtn\decision_press.png" />
+    <None Include="img\ExposureBtn\decision_mouseover.png" />
+    <None Include="img\ExposureBtn\decision.png" />
+    <None Include="img\ExposureBtn\back_press.png" />
+    <None Include="img\ExposureBtn\back_mouseover.png" />
+    <None Include="img\ExposureBtn\back.png" />
+    <None Include="img\GHS\GHS08.gif" />
+    <None Include="img\GHS\GHS07.gif" />
+    <None Include="img\GHS\GHS06.gif" />
+    <None Include="img\GHS\GHS05.gif" />
+    <None Include="img\GHS\GHS04.gif" />
+    <None Include="img\GHS\GHS03.gif" />
+    <None Include="img\GHS\GHS02.gif" />
+    <None Include="img\GHS\GHS01.gif" />
+    <None Include="img\GHS\GHS09.gif" />
+    <None Include="img\DevExpress\GrayScale_Delete_32x32.png" />
+    <None Include="img\DevExpress\GrayScale_Delete_16x16.png" />
+    <None Include="img\DevExpress\GrayScale_Add_32x32.png" />
+    <None Include="img\DevExpress\GrayScale_Add_16x16.png" />
+    <None Include="img\ELSA\save_mouseover.jpg" />
+    <None Include="img\ELSA\save.jpg" />
+    <None Include="img\ELSA\save_press.jpg" />
+    <None Include="img\ELSA\delete_mouseover.jpg" />
+    <None Include="img\ELSA\delete.jpg" />
+    <None Include="img\ELSA\close_press.jpg" />
+    <None Include="img\ELSA\close_mouseover.jpg" />
+    <None Include="img\ELSA\close.jpg" />
+    <None Include="img\ELSA\search_small_press.jpg" />
+    <None Include="img\ELSA\search_small_mouseover.jpg" />
+    <None Include="img\ELSA\search_small.jpg" />
+    <None Include="img\ELSA\search_big_press.jpg" />
+    <None Include="img\ELSA\search_big_mouseover.jpg" />
+    <None Include="img\ELSA\search_big.jpg" />
+    <None Include="img\ELSA\register_press.jpg" />
+    <None Include="img\ELSA\register_mouseover.jpg" />
+    <None Include="img\ELSA\register.jpg" />
+    <None Include="img\ELSA\list_press.jpg" />
+    <None Include="img\ELSA\list_mouseover.jpg" />
+    <None Include="img\ELSA\list.jpg" />
+    <None Include="img\ELSA\edit_press.jpg" />
+    <None Include="img\ELSA\edit_mouseover.jpg" />
+    <None Include="img\ELSA\edit.jpg" />
+    <None Include="img\ELSA\delete_press.jpg" />
+    <None Include="img\BRAMS\bul_img01.png" />
+    <None Include="img\BRAMS\bul_img02.png" />
+    <None Include="img\DevExpress\Home_32x32.png" />
+    <None Include="img\DevExpress\Home_16x16.png" />
+    <None Include="img\bul_img02.png" />
+    <None Include="img\bul_img01.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>이 프로젝트는 이 컴퓨터에 없는 NuGet 패키지를 참조합니다. 해당 패키지를 다운로드하려면 NuGet 패키지 복원을 사용하십시오. 자세한 내용은 http://go.microsoft.com/fwlink/?LinkID=322105를 참조하십시오. 누락된 파일은 {0}입니다.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.targets'))" />
+    <Error Condition="!Exists('..\packages\System.Data.SQLite.Core.1.0.103\build\net46\System.Data.SQLite.Core.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\System.Data.SQLite.Core.1.0.103\build\net46\System.Data.SQLite.Core.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" />
+  <Import Project="..\packages\System.Data.SQLite.Core.1.0.103\build\net46\System.Data.SQLite.Core.targets" Condition="Exists('..\packages\System.Data.SQLite.Core.1.0.103\build\net46\System.Data.SQLite.Core.targets')" />
+</Project>

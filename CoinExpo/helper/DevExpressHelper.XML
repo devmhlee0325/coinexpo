@@ -1,0 +1,70 @@
+﻿<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>DevExpressHelper</name>
+    </assembly>
+    <members>
+        <member name="F:DevExpressHelper.Form_InputNum.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:DevExpressHelper.Form_InputNum.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:DevExpressHelper.Form_InputNum.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="T:DevExpressHelper.Init_FormRibbon">
+            <summary>
+            RIBBON FORM 초기 설정
+            </summary>
+        </member>
+        <member name="M:DevExpressHelper.Loading.#ctor(System.Windows.Forms.Form)">
+            <summary>
+            로딩창 선언
+            </summary>
+            <param name="main"></param>
+        </member>
+        <member name="M:DevExpressHelper.Loading.Open">
+            <summary>
+            로딩창 시작
+            </summary>
+        </member>
+        <member name="M:DevExpressHelper.Loading.Close">
+            <summary>
+            로딩창 종료
+            </summary>
+        </member>
+        <member name="M:DevExpressHelper.Loading.Text(System.String,System.String)">
+            <summary>
+            로딩 텍스트 수정
+            </summary>
+            <param name="str"></param>
+            <param name="desc"></param>
+        </member>
+        <member name="F:DevExpressHelper.Form_Loading.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:DevExpressHelper.Form_Loading.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:DevExpressHelper.Form_Loading.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+    </members>
+</doc>
